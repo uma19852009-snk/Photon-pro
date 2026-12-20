@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.PhotonPro" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#D9A441</item>
+        <item name="colorPrimaryVariant">#A97922</item>
+        <item name="colorOnPrimary">#101114</item>
+        <item name="android:statusBarColor">#090A0D</item>
+        <item name="android:navigationBarColor">#090A0D</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
